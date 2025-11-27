@@ -1,0 +1,37 @@
+# --- Maven ---
+target/
+dependency-reduced-pom.xml
+build/
+!.mvn/wrapper/maven-wrapper.jar
+
+# --- Logs ---
+*.log
+
+# --- IDE: NetBeans ---
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+build/
+nbactions.xml
+nb-configuration.xml
+
+# --- IDE: IntelliJ ---
+.idea/
+*.iml
+out/
+
+# --- IDE: Eclipse ---
+.settings/
+.project
+.classpath
+
+# --- Java ---
+*.class
+*.jar
+*.war
+*.ear
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db
